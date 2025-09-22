@@ -1,0 +1,3 @@
+-sticky navbar
+-header aur footer in seprate files
+-weather display according to location on home page
